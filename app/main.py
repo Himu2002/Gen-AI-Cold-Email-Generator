@@ -1,9 +1,13 @@
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.dirname(__file__)))
+
 import streamlit as st
 from langchain_community.document_loaders import WebBaseLoader
 
-from chains import Chain
-from projects import Projects
-from utils import clean_text
+from app.projects import Projects
+from app.chains import Chain
+from app.utils import clean_text
 
 
 def create_streamlit_app(chain, projects, clean_text):
