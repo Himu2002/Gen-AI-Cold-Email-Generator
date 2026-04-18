@@ -7,3 +7,4 @@ chromadb
 pandas
 beautifulsoup4
 lxml
+protobuf==3.20.3
